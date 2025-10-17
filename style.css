@@ -1,0 +1,58 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f4f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+  }
+  
+  .profile-card {
+    background-color: #fff;
+    width: 300px;
+    border: 2px solid #e5e7eb;  /* border = batas luar */
+    border-radius: 15px;
+    padding: 20px;              /* padding = ruang dalam */
+    margin: 10px;               /* margin = jarak luar */
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .profile-card img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 3px solid #3b82f6;
+    margin-bottom: 15px;
+  }
+  
+  .profile-card h2 {
+    margin: 10px 0 5px;
+    color: #1f2937;
+    font-size: 20px;
+  }
+  
+  .profile-card p {
+    margin: 0;
+    color: #6b7280;
+    font-size: 14px;
+  }
+  
+  .social-links {
+    margin-top: 15px;
+  }
+  
+  .social-links a {
+    text-decoration: none;
+    color: #3b82f6;
+    margin: 0 10px;
+    font-weight: bold;
+    transition: color 0.3s;
+  }
+  
+  .social-links a:hover {
+    color: #1d4ed8;
+  }
+  
